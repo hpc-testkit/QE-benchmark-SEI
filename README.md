@@ -1,12 +1,12 @@
-Quantum ESPRESSO Benchmark Case: 198-Atom Cu–Li Interface AIMD System
+**Quantum ESPRESSO Benchmark Case: 198-Atom Cu–Li Interface AIMD System**
 
-(1) Introduction  
+**(1) Introduction**  
 This benchmark case is based on Quantum ESPRESSO and models a first-principles molecular dynamics (AIMD) simulation of interfacial reactions between a Cu–Li metallic interface and electrolyte molecules. The system contains **198 atoms and 7 elements**, representing a complex heterogeneous interface.  
 
 The simulation employs short-time AIMD (nstep = 5) but includes full self-consistent field (SCF) calculations at each step, making it computationally demanding. This setup provides a realistic and high-load workload suitable for evaluating modern HPC platforms in terms of floating-point performance in DFT calculations, parallel scalability of AIMD simulations, as well as memory bandwidth and I/O subsystem efficiency.  
 
 
-(2) Input Files  
+**(2) Input Files**  
 The benchmark test requires the following files:
 
 | File Name       | Description                                                          |
@@ -21,7 +21,7 @@ The benchmark test requires the following files:
 - Input parameters in `qe.in` should NOT be changed for benchmarking consistency, except for `nstep`, which can be adjusted as needed.
 
 
-(3) How to Run  
+**(3) How to Run**  
 1. Compile Quantum ESPRESSO using your preferred compiler (e.g., AOCC, Intel).  
 2. Prepare the directory structure:
 ```
@@ -40,16 +40,16 @@ The benchmark test requires the following files:
 4. Run the benchmark: `bash run_script.sh`.  
 
 
-(4) Key Features  
+**(4) Key Features**  
 - Realistic interface system: Cu–Li + electrolyte molecules  
 - Moderate scale: 198 atoms, 7 elements  
 - AIMD workload: SCF + ionic steps combined  
 - HPC-oriented: Suitable for performance and scalability evaluation  
 
 
-(5) Availability  
+**(5) Availability**  
 This QE benchmark case is open-source. Users are welcome to download, use, and contribute via the repository.
 
 
-(6) Reference  
+**(6) Reference**  
 Yu, W. et al. Nature Chemistry 17, 246–255 (2025).
