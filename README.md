@@ -1,4 +1,4 @@
-# Quantum ESPRESSO Benchmark Case: 198-Atom Cu–Li Interface AIMD System
+# Quantum ESPRESSO Benchmark Case: AIMD of Cu–Li Electrolyte Interface (198 Atoms)
 
 ## (1) Introduction  
 This benchmark case is based on Quantum ESPRESSO and models a first-principles molecular dynamics (AIMD) simulation of interfacial reactions between a Cu–Li metallic interface and electrolyte molecules. The system contains **198 atoms and 7 elements**, representing a complex heterogeneous interface.  
