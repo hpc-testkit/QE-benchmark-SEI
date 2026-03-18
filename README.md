@@ -22,7 +22,7 @@ The benchmark test requires the following files:
 
 
 ## (3) How to Run  
-1. Load required modules or environment variables (if needed).
+1. Load required modules or environment variables (e.g., compiler, MPI library, or math libraries).
 2. Compile Quantum ESPRESSO using your preferred compiler (e.g., AOCC, Intel).  
 3. Prepare the directory structure:
 ```
