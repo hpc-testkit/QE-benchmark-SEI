@@ -24,6 +24,7 @@ The benchmark test requires the following files:
 (3) How to Run  
 1. Compile Quantum ESPRESSO using your preferred compiler (e.g., AOCC, Intel).  
 2. Prepare the directory structure:
+.
 ├── qe.in
 ├── pseudo/
 │ ├── Cu.paw.z_11.ld1.psl.v1.0.0-low.upf
