@@ -22,8 +22,9 @@ The benchmark test requires the following files:
 
 
 ## (3) How to Run  
-1. Compile Quantum ESPRESSO using your preferred compiler (e.g., AOCC, Intel).  
-2. Prepare the directory structure:
+1. Load required modules or environment variables (if needed).
+2. Compile Quantum ESPRESSO using your preferred compiler (e.g., AOCC, Intel).  
+3. Prepare the directory structure:
 ```
 ├── qe.in
 ├── pseudo/
@@ -36,8 +37,8 @@ The benchmark test requires the following files:
 │ └── f_pbe_v1.4.uspp.F.UPF
 └── run_script.sh
 ```
-3. Edit `run_script.sh` and update the path to your `pw.x` executable.  
-4. Run the benchmark: `bash run_script.sh`.  
+4. Edit `run_script.sh` and update the path to your `pw.x` executable.  
+5. Run the benchmark: `bash run_script.sh`.  
 
 
 ## (4) Key Features  
